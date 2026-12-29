@@ -34,10 +34,13 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 EPISODES_DIR = ROOT_DIR / "episodes"
 
 TEXT_MODELS = [
-    "gemini-3.8-flash",
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
 ]
+
+# 実行中に 404/503 が続いたモデルを記憶し、毎ステップ待ち直すのを防ぐ
+_SKIPPED_TEXT_MODELS: set[str] = set()
 
 WIKISOURCE_API = "https://zh.wikisource.org/w/api.php"
 USER_AGENT = "KanbunPodcastReader/1.0 (https://github.com/local/kanbun-podcast-reader)"
@@ -49,10 +52,12 @@ def call_gemini_text(
     model: str = "",
     use_search: bool = False,
     json_mode: bool = False,
-    max_retries: int = 3,
+    max_retries: int = 2,
 ) -> tuple[str, list[dict]]:
-    """Gemini REST APIでテキスト生成（404/429/503時の自動リトライ＆モデルフォールバック付き）。"""
-    models = [model] if model else TEXT_MODELS
+    """Gemini REST APIでテキスト生成（404/429/503/タイムアウト時の高速フォールバック付き）。"""
+    models = [model] if model else [m for m in TEXT_MODELS if m not in _SKIPPED_TEXT_MODELS]
+    if not models:
+        models = list(TEXT_MODELS)
     last_err = None
 
     for m in models:
@@ -82,7 +87,7 @@ def call_gemini_text(
                 method="POST",
             )
             try:
-                with urllib.request.urlopen(req, timeout=180, context=generate_audio.get_ssl_context()) as resp:
+                with urllib.request.urlopen(req, timeout=45, context=generate_audio.get_ssl_context()) as resp:
                     body = json.loads(resp.read().decode("utf-8"))
                     candidates = body.get("candidates", [])
                     if not candidates:
@@ -106,12 +111,25 @@ def call_gemini_text(
                 err_body = e.read().decode("utf-8", errors="replace")
                 last_err = RuntimeError(f"HTTP {e.code} ({m}): {err_body[:400]}")
                 if e.code in (429, 503) and attempt < max_retries:
-                    wait_sec = 8 * attempt
+                    wait_sec = 4 * attempt
                     print(f"  ⏳ 一時混雑/制限 ({e.code}, {m})。{wait_sec}秒待って再試行します...")
                     time.sleep(wait_sec)
                     continue
                 if e.code in (404, 429, 503) and len(models) > 1:
+                    if e.code in (404, 503):
+                        _SKIPPED_TEXT_MODELS.add(m)
                     print(f"  ℹ️  モデル {m} をスキップし、別モデルへ切り替えます ({e.code})...")
+                    break
+                raise last_err from e
+            except (urllib.error.URLError, TimeoutError, OSError) as e:
+                last_err = RuntimeError(f"Network/Timeout ({m}): {e}")
+                if attempt < max_retries:
+                    print(f"  ⏳ 通信タイムアウト ({m})。再試行します...")
+                    time.sleep(3)
+                    continue
+                if len(models) > 1:
+                    _SKIPPED_TEXT_MODELS.add(m)
+                    print(f"  ℹ️  モデル {m} が応答遅延のため別モデルへ切り替えます...")
                     break
                 raise last_err from e
 
@@ -585,14 +603,23 @@ def build_student_episode(
     chars_per_minute: int,
     voice: str,
     model: str = "",
+    fixed_id: str = "",
+    fixed_vol: str = "",
+    fixed_series: str = "",
+    aruaru_hint: str = "",
 ) -> dict:
     """中学生向け（5ステップ構成・最大10分以内・家庭ガイドライン準拠）のエピソードを作成する。"""
     max_chars = max_minutes * chars_per_minute
-    target_chars = int(max_chars * 0.75)  # 10分上限なら目標約7.5分（2,250文字前後）
+    target_chars = int(max_chars * 0.75)
     guidelines = load_student_guidelines()
     print(f"\n🎓 [中学生モード] 5ステップ構成（目標 約{max(5, int(max_minutes*0.75))}分 / 上限 {max_minutes}分）を作成中 ...")
     if guidelines:
         print("  📋 家庭ルール・制作ガイドライン (docs/student_guidelines.md) を適用します")
+
+    hint_block = f"\n【日常あるあるの切り口ヒント】\n{aruaru_hint}\n" if aruaru_hint else ""
+    series_rule = f'"{fixed_series}"（厳守）' if fixed_series else '"中学漢文：故事成語スタート（または 中学漢文：論語・名言スタート 等）"'
+    vol_rule = f'"{fixed_vol}"（厳守）' if fixed_vol else '"Vol.1 など"'
+    id_rule = f'"{fixed_id}"（厳守）' if fixed_id else '"student_英小文字アンダースコアID"'
 
     prompt = f"""あなたは私立進学校に通う中学1年生（女子）に向けた、通学電車で5〜8分で聴けるおしゃれで知的な「漢文スタート」音声番組の脚本家です。
 
@@ -601,7 +628,7 @@ def build_student_episode(
 
 【テーマ】
 {topic}
-
+{hint_block}
 【参考古典素材】
 {source_material}
 
@@ -609,14 +636,14 @@ def build_student_episode(
 必ず以下の **5つのパート（chapters）** をこの順番で作ること：
 1. `01_aruaru` (`stepType`: "aruaru") — **①日常生活にある故事成語のあるある**
    - ガイドラインの家庭ルール（21時スマホ制限・夜更かし描写NG等）を厳守したうえで、「うわ、それわかる！」と共感できるリアルな日常シーンから軽快に入る。
-2. `02_idiom` (`stepType`: "idiom") — **②故事成語（または名句）の紹介**
-   - `idiom`: `{{"word": "矛盾", "reading": "むじゅん", "coreMeaning": "言っていること同士がつじつまが合わないこと"}}`
+2. `02_idiom` (`stepType`: "idiom") — **②故事成語（または名句・漢詩）の紹介**
+   - `idiom`: `{{"word": "代表語や詩題", "reading": "よみ", "coreMeaning": "核心の意味（1行）"}}`
    - 意味と出典・背景ストーリーを簡潔に紹介。
 3. `03_reading` (`stepType`: "reading") — **③読み下し文（＋原文白文＋丁寧な語句＆ドヤ顔ポイント）**
    - `original`: 正確な漢文の原文（白文・句読点付き）
    - `kakikudashi`: 正確な書き下し文
    - `kakikudashiRuby`: 難読語（8〜15箇所程度）に `<ruby>漢字<rt>よみ</rt></ruby>` を付けたHTML（閉じタグ厳守）
-   - `glossary`: 中1女子が知らない可能性のある **国名・人名・昔の道具（例：楚、矛、盾）** と **テスト頻出の漢文語句（例：鬻ぐ、何如）** を 4〜6個リスト化 (`[{{"term": "楚", "reading": "そ", "meaning": "昔の中国にあった大きな国の名前"}}]`)。
+   - `glossary`: 中1女子が知らない可能性のある **国名・人名・昔の道具** と **テスト頻出の漢文語句** を 4〜7個リスト化 (`[{{"term": "...", "reading": "...", "meaning": "..."}}]`)。
    - `commentary`: `glossary` の語句を、音声で聴いただけでも情景が浮かぶように丁寧に・テンポよく説明する「ドヤ顔ポイント解説」。
 4. `04_modern` (`stepType`: "modern") — **④現代語訳**
    - `modern`: 国語が得意な中1がすっと情景を思い浮かべられる、自然でキレのある現代語訳。
@@ -629,14 +656,14 @@ def build_student_episode(
 
 【出力JSONスキーマ】
 {{
-  "id": "student_英小文字アンダースコアID（例: student_mujun）",
-  "series": "中学漢文：故事成語スタート（または 中学漢文：論語・漢詩スタート）",
-  "seriesReading": "ちゅうがくかんぶん、こじせいごスタート",
-  "episodeNumber": "Vol.1 など",
-  "title": "矛盾（むじゅん）",
-  "titleReading": "むじゅん",
+  "id": {id_rule},
+  "series": {series_rule},
+  "seriesReading": "シリーズの読み（例: ちゅうがくかんぶん、こじせいごスタート）",
+  "episodeNumber": {vol_rule},
+  "title": "題材名（よみ）",
+  "titleReading": "よみ",
   "subtitle": "日常あるあるから引き寄せる1行サブタイトル",
-  "source": "『韓非子』難一篇 など",
+  "source": "出典表記（例: 『戦国策』斉策）",
   "chapters": [
     {{
       "id": "01_aruaru",
@@ -665,12 +692,12 @@ def build_student_episode(
       "id": "03_reading",
       "stepType": "reading",
       "numberLabel": "STEP 3",
-      "title": "原文と読み下し文を味わう",
+      "title": "原文と読み下し文＆ドヤ顔ポイント",
       "original": "...",
       "kakikudashi": "...",
       "kakikudashiRuby": "...",
       "glossary": [
-        {{"term": "楚", "reading": "そ", "meaning": "昔の中国にあった大きな国の名前"}}
+        {{"term": "...", "reading": "...", "meaning": "..."}}
       ],
       "modern": "",
       "commentary": "..."
@@ -703,8 +730,12 @@ def build_student_episode(
 
     raw_json, _ = call_gemini_text(api_key=api_key, prompt=prompt, model=model, json_mode=True)
     ep = parse_json_response(raw_json)
-    ep_id = re.sub(r"[^a-z0-9_]+", "_", ep.get("id", "student_episode").lower()).strip("_")
+    ep_id = fixed_id or re.sub(r"[^a-z0-9_]+", "_", ep.get("id", "student_episode").lower()).strip("_")
     ep["id"] = ep_id
+    if fixed_vol:
+        ep["episodeNumber"] = fixed_vol
+    if fixed_series:
+        ep["series"] = fixed_series
     ep["audience"] = "student"
     ep["partIndex"] = 1
     ep["partTotal"] = 1

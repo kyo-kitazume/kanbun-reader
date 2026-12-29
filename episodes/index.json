@@ -64,6 +64,45 @@
       "partTotal": 3,
       "estimatedMinutes": 10,
       "path": "episodes/kikokushi_10_bou_p1/episode.json"
+    },
+    {
+      "id": "student_04_dasoku",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.4",
+      "title": "蛇足（だそく）",
+      "subtitle": "せっかくのナイスな返信に、余計な一言を足して台無しにしちゃう瞬間",
+      "source": "『戦国策』斉策一「昭陽為楚伐魏」",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 7,
+      "path": "episodes/student_04_dasoku/episode.json"
+    },
+    {
+      "id": "student_05_gojippo",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.5",
+      "title": "五十歩百歩",
+      "subtitle": "テスト前に「私まだ2ページだし！」と比べ合うけど大差ない件",
+      "source": "『孟子』梁恵王上",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 6,
+      "path": "episodes/student_05_gojippo/episode.json"
+    },
+    {
+      "id": "student_06_chosanboshi",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.6",
+      "title": "朝三暮四",
+      "subtitle": "中身は同じなのに、見せ方だけで納得しちゃう私たちの心理",
+      "source": "『列子』黄帝篇",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 6,
+      "path": "episodes/student_06_chosanboshi/episode.json"
     }
   ]
 }

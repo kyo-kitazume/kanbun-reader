@@ -227,7 +227,7 @@ def call_gemini_tts(
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=180, context=get_ssl_context()) as resp:
+            with urllib.request.urlopen(req, timeout=75, context=get_ssl_context()) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
                 candidates = body.get("candidates", [])
                 if not candidates:
