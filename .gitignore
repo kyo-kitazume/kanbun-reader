@@ -1,0 +1,15 @@
+# APIキー・機密ファイル・家庭メモは絶対にGitに上げない
+.env
+.env.*
+gemini_api.txt
+*api*.txt
+*secret*
+*token*
+*.key
+docs/
+
+# macOS / Python 一時ファイル
+.DS_Store
+__pycache__/
+*.pyc
+*.wav

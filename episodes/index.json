@@ -1,0 +1,69 @@
+{
+  "episodes": [
+    {
+      "id": "student_01_mujun",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.1",
+      "title": "矛盾（むじゅん）",
+      "subtitle": "「絶対勉強に集中する！」の3分後に別デバイスで推し動画を開いてしまう話",
+      "source": "『韓非子』難一篇",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 6,
+      "path": "episodes/student_01_mujun/episode.json"
+    },
+    {
+      "id": "student_02_gyofu",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.2",
+      "title": "漁夫の利（ぎょふのり）",
+      "subtitle": "2人が意地を張り合っている間に、第3者がさらっと美味しいとこ取りする話",
+      "source": "『戦国策』燕策",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 7,
+      "path": "episodes/student_02_gyofu/episode.json"
+    },
+    {
+      "id": "student_03_suikou",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.3",
+      "title": "推敲（すいこう）",
+      "subtitle": "友達へのLINEの一文を「！にする？絵文字つける？」と悩みすぎる話",
+      "source": "『唐詩紀事』",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 6,
+      "path": "episodes/student_03_suikou/episode.json"
+    },
+    {
+      "id": "kikokushi_09_ken",
+      "audience": "business",
+      "series": "鬼谷子をビジネスに読む",
+      "episodeNumber": "第九回",
+      "title": "権（けん）",
+      "subtitle": "誰に、どのような言葉を使うのか",
+      "source": "『鬼谷子』巻上・権篇第九",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 14,
+      "path": "episodes/kikokushi_09_ken/episode.json"
+    },
+    {
+      "id": "kikokushi_10_bou_p1",
+      "audience": "business",
+      "series": "鬼谷子をビジネスに読む",
+      "episodeNumber": "第十回（前編）",
+      "title": "謀 — 情勢を測り、人間のタイプを見極める技術",
+      "subtitle": "複雑な交渉や人事で、相手の本音と心理タイプをどう見極めるか？",
+      "source": "『鬼谷子』巻中・謀篇第十",
+      "partIndex": 1,
+      "partTotal": 3,
+      "estimatedMinutes": 10,
+      "path": "episodes/kikokushi_10_bou_p1/episode.json"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#F7F4EC"/>
+  <rect x="64" y="64" width="384" height="384" rx="72" fill="#A83226"/>
+  <rect x="86" y="86" width="340" height="340" rx="54" fill="none" stroke="#F7F4EC" stroke-opacity="0.35" stroke-width="10"/>
+  <text x="256" y="330" text-anchor="middle" fill="#FFFDF8" font-family="Hiragino Mincho ProN, Yu Mincho, Georgia, serif" font-size="228" font-weight="700">古</text>
+</svg>

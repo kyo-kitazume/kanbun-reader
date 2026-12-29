@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="kpop-light" data-font="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="漢文スタート" />
+  <meta name="theme-color" content="#F6F4FB" id="meta-theme-color" />
+  <title>漢文スタート｜通学5分の故事成語・漢文</title>
+  <link rel="icon" href="./icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest-student.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body data-page-mode="student">
+  <header class="app-header">
+    <div class="header-top">
+      <div class="brand" id="btn-open-library-brand" role="button" tabindex="0" title="エピソード一覧を開く">
+        <span class="seal">漢</span>
+        <div class="brand-text">
+          <div class="series-label" id="series-label">中学漢文：故事成語スタート</div>
+          <h1 class="episode-title" id="episode-title">読み込み中...</h1>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="studio-btn" id="btn-open-library" type="button" title="エピソード一覧">
+          <span>一覧</span>
+          <span class="count-badge" id="library-count">0</span>
+        </button>
+        <button class="icon-btn" id="btn-theme" type="button" aria-label="テーマ着せ替え" title="テーマ着せ替え">
+          <span id="theme-icon">🌌</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="toolbar" role="toolbar" aria-label="表示設定">
+      <button class="pill active" id="toggle-original" type="button" aria-pressed="true">原文</button>
+      <button class="pill active" id="toggle-ruby" type="button" aria-pressed="true">ルビ</button>
+      <button class="pill" id="btn-font-size" type="button">文字：中</button>
+      <button class="pill offline-pill" id="btn-offline-save" type="button" title="Wi-Fiで事前保存すると通学中のパケット消費ゼロ">
+        📥 オフライン保存
+      </button>
+    </div>
+  </header>
+
+  <div class="offline-banner" id="offline-banner" hidden>
+    オフライン中です — 保存済みのエピソードをパケット消費ゼロで再生できます
+  </div>
+
+  <div class="toast" id="celebration-toast" hidden></div>
+
+  <main class="reader-main" id="reader-main">
+    <section class="episode-hero">
+      <div class="hero-top-row">
+        <p class="hero-source" id="episode-source"></p>
+        <span class="completed-pill" id="hero-completed-pill" hidden>✨ クリア済</span>
+      </div>
+      <p class="hero-subtitle" id="episode-subtitle"></p>
+      <div class="hero-hint" id="hero-hint">
+        STEP 1から順に再生すると、画面を見ながら5ステップでサクッと頭に入ります。
+      </div>
+    </section>
+
+    <div class="chapters-list" id="chapters-list" aria-live="polite"></div>
+
+    <section class="sources-box" id="sources-box" hidden>
+      <h3 class="sources-title">参考ソース</h3>
+      <ul class="sources-list" id="sources-list"></ul>
+    </section>
+  </main>
+
+  <footer class="player-bar" id="player-bar">
+    <div class="progress-wrap">
+      <input type="range" id="seek-bar" class="seek-bar" min="0" max="1000" value="0" aria-label="再生位置" />
+      <div class="time-row">
+        <span id="time-current">0:00</span>
+        <span class="now-playing" id="now-playing-label">STEP 1 をタップしてスタート</span>
+        <span id="time-duration">0:00</span>
+      </div>
+    </div>
+
+    <div class="controls-row">
+      <button class="speed-btn" id="btn-speed" type="button" aria-label="再生速度">1.0x</button>
+
+      <div class="transport-group">
+        <button class="ctrl-btn" id="btn-prev" type="button" aria-label="前のステップ">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+        </button>
+        <button class="play-btn" id="btn-play" type="button" aria-label="再生または一時停止">
+          <svg id="icon-play" viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <svg id="icon-pause" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" hidden><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+        <button class="ctrl-btn" id="btn-next" type="button" aria-label="次のステップ">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+        </button>
+      </div>
+
+      <button class="sync-btn active" id="btn-autosync" type="button" title="再生中のステップへ自動スクロール">追従</button>
+    </div>
+  </footer>
+
+  <!-- Student Bookshelf Modal -->
+  <div class="modal-backdrop" id="library-modal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="library-title">
+      <div class="modal-header">
+        <h2 id="library-title">エピソード一覧</h2>
+        <button class="close-btn" id="btn-close-library" type="button" aria-label="閉じる">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="progress-summary" id="progress-summary">
+          <span class="stat-chip" id="stat-cleared">✨ クリア 0 作品</span>
+          <span class="stat-chip" id="stat-streak">🔥 連続 0 日</span>
+        </div>
+
+        <div class="theme-picker">
+          <span class="theme-picker-label">着せ替え：</span>
+          <div class="theme-swatches">
+            <button class="swatch-btn" data-theme-choice="kpop-light" type="button">💜 ラベンダー</button>
+            <button class="swatch-btn" data-theme-choice="kpop-dark" type="button">🌌 ネオン夜</button>
+            <button class="swatch-btn" data-theme-choice="light" type="button">和紙</button>
+            <button class="swatch-btn" data-theme-choice="dark" type="button">墨夜</button>
+          </div>
+        </div>
+
+        <div class="library-list" id="library-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="audio-el" preload="none" playsinline></audio>
+
+  <script src="./episodes/data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
