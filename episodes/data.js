@@ -104,6 +104,32 @@ window.__KANBUN_INDEX__ = {
       "partTotal": 1,
       "estimatedMinutes": 6,
       "path": "episodes/student_06_chosanboshi/episode.json"
+    },
+    {
+      "id": "student_08_saiougauma",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.8",
+      "title": "塞翁が馬（さいおうがうま）",
+      "subtitle": "最悪のハプニングが、最高のラッキーに変わる瞬間",
+      "source": "『淮南子』人間訓",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 4,
+      "path": "episodes/student_08_saiougauma/episode.json"
+    },
+    {
+      "id": "student_09_shimensoka",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.9",
+      "title": "四面楚歌",
+      "subtitle": "クラスの意見が全員反対！そんな時の絶体絶命回避術",
+      "source": "『史記』項羽本紀",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 3,
+      "path": "episodes/student_09_shimensoka/episode.json"
     }
   ]
 };
@@ -1171,5 +1197,281 @@ window.__KANBUN_EPISODES__ = {
     ],
     "estimatedChars": 1538,
     "estimatedMinutes": 6
+  },
+  "student_08_saiougauma": {
+    "id": "student_08_saiougauma",
+    "series": "中学漢文：故事成語スタート",
+    "seriesReading": "ちゅうがくかんぶん、こじせいごスタート",
+    "episodeNumber": "Vol.8",
+    "title": "塞翁が馬（さいおうがうま）",
+    "titleReading": "さいおうがうま",
+    "subtitle": "最悪のハプニングが、最高のラッキーに変わる瞬間",
+    "source": "『淮南子』人間訓",
+    "chapters": [
+      {
+        "id": "01_aruaru",
+        "stepType": "aruaru",
+        "numberLabel": "STEP 1",
+        "title": "テストの失敗、実はチャンス？",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "ねえ、こんな経験ない？テストでケアレスミスをして「もう最悪！」って落ち込んでたのに、そのミスのおかげで先生が丁寧に解説してくれて、結果的に苦手だった単元が完璧に理解できたこと。あるいは、電車に乗り遅れたおかげで、偶然推しの広告を見つけてテンション爆上がりしたとか。一見「不幸」に見えることが、実は「幸運」の入り口だったりする。今日はそんな不思議な運命の話だよ。",
+        "audioFile": "episodes/student_08_saiougauma/audio/01_aruaru.m4a",
+        "speechText": "中学漢文、故事成語スタート。第８回、塞翁が馬。ねえ、こんな経験ない？テストでケアレスミスをして、もう最悪って落ち込んでたのに、そのミスのおかげで先生が丁寧に解説してくれて、結果的に苦手だった単元が完璧に理解できたこと。あるいは、電車に乗り遅れたおかげで、偶然推しの広告を見つけてテンション爆上がりしたとか。一見、不幸に見えることが、実は幸運の入り口だったりする。今日はそんな不思議な運命の話だよ。",
+        "estimatedSeconds": 40,
+        "audioReady": true
+      },
+      {
+        "id": "02_idiom",
+        "stepType": "idiom",
+        "numberLabel": "STEP 2",
+        "title": "今日のことば：塞翁が馬",
+        "idiom": {
+          "word": "塞翁が馬",
+          "reading": "さいおうがうま",
+          "coreMeaning": "人生の幸・不幸は予測できず、変化し続けるものだということ。"
+        },
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "中国の古い書物『淮南子（えなんじ）』に出てくるお話。国境近くに住むおじいさんの馬が逃げ出したことから始まる、人生の不思議な巡り合わせを描いた物語だよ。",
+        "audioFile": "episodes/student_08_saiougauma/audio/02_idiom.m4a",
+        "speechText": "今日のことばは、塞翁が馬。さいおうがうま。意味は、人生の幸、不幸は予測できず、変化し続けるものだということ。中国の古い書物、えなんじに出てくるお話。国境近くに住むおじいさんの馬が逃げ出したことから始まる、人生の不思議な巡り合わせを描いた物語だよ。",
+        "estimatedSeconds": 25,
+        "audioReady": true
+      },
+      {
+        "id": "03_reading",
+        "stepType": "reading",
+        "numberLabel": "STEP 3",
+        "title": "原文と読み下し文＆ドヤ顔ポイント",
+        "original": "近塞上之人、有善術者、馬無故亡而入胡。人皆吊之。其父曰、「此何遽不為福乎？」",
+        "kakikudashi": "塞上の人に、善術者有り。馬無故に亡げて胡に入（い）る。人皆之を吊（とむら）ふ。其の父曰く、「此れ何ぞ遽（にわ）かに福と為らざらんや」と。",
+        "kakikudashiRuby": "<ruby>塞上<rt>さいじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に、<ruby>善術者<rt>ぜんじゅつしゃ</rt></ruby>有り。<ruby>馬<rt>うま</rt></ruby><ruby>無故<rt>むこ</rt></ruby>に<ruby>亡<rt>に</rt></ruby>げて<ruby>胡<rt>こ</rt></ruby>に<ruby>入<rt>い</rt></ruby>る。<ruby>人<rt>ひと</rt></ruby><ruby>皆<rt>みな</rt></ruby><ruby>之<rt>これ</rt></ruby>を<ruby>吊<rt>とむら</rt></ruby>ふ。<ruby>其<rt>そ</rt></ruby>の<ruby>父<rt>ちち</rt></ruby><ruby>曰<rt>いわ</rt></ruby>く、「<ruby>此<rt>これ</rt></ruby><ruby>何<rt>なん</rt></ruby>ぞ<ruby>遽<rt>にわ</rt></ruby>かに<ruby>福<rt>ふく</rt></ruby>と<ruby>為<rt>な</rt></ruby>らざらんや」と。",
+        "glossary": [
+          {
+            "term": "塞上",
+            "reading": "さいじょう",
+            "meaning": "国境のとりで近く。"
+          },
+          {
+            "term": "胡",
+            "reading": "こ",
+            "meaning": "中国の北方に住む異民族の地。"
+          },
+          {
+            "term": "吊",
+            "reading": "とむらう",
+            "meaning": "不幸を慰めること。"
+          },
+          {
+            "term": "何遽",
+            "reading": "なんぞにわかに",
+            "meaning": "どうしてすぐに〜だろうか（いや、そうとは限らない）。"
+          }
+        ],
+        "modern": "",
+        "commentary": "ここでドヤ顔ポイント！「吊」は現代語の「つるす」じゃなくて「お悔やみ・慰問」のこと。そして「何遽（なんぞにわかに）〜ざらんや」は、「どうしてすぐに〜と言い切れるだろうか、いや、まだわからないよ！」という、漢文特有の反語の形。このおじいさん、めちゃくちゃ冷静でかっこいいよね。",
+        "audioFile": "episodes/student_08_saiougauma/audio/03_reading.m4a",
+        "speechText": "それでは、読み下し文を聴いてみましょう。さいじょうのひとに、ぜんじゅつしゃあり。うまむこににげてこにいる。ひとみなこれをとむらふ。そのちちいわく、これなんぞにわかにふくとならざらんや、と。ここでドヤ顔ポイント。吊は、現代語のつるすじゃなくて、お悔やみや慰問のこと。そして、なんぞにわかに、ふくとならざらんや、は、どうしてすぐに福と言い切れるだろうか、いや、まだわからないよ、という、漢文特有の反語の形。このおじいさん、めちゃくちゃ冷静でかっこいいよね。",
+        "estimatedSeconds": 45,
+        "audioReady": true
+      },
+      {
+        "id": "04_modern",
+        "stepType": "modern",
+        "numberLabel": "STEP 4",
+        "title": "現代語訳でストーリーをつかむ",
+        "original": "居数月、其馬将胡駿馬而帰。人皆賀之。其父曰、「此何遽不能為禍乎？」",
+        "kakikudashi": "数月居て、其の馬、胡の駿馬を将（ひき）ゐて帰る。人皆之を賀（が）す。其の父曰く、「此れ何ぞ遽かに禍と為らざらんや」と。",
+        "kakikudashiRuby": "<ruby>数月<rt>すうげつ</rt></ruby><ruby>居<rt>い</rt></ruby>て、<ruby>其<rt>そ</rt></ruby>の<ruby>馬<rt>うま</rt></ruby>、<ruby>胡<rt>こ</rt></ruby>の<ruby>駿馬<rt>しゅんば</rt></ruby>を<ruby>将<rt>ひき</rt></ruby>ゐて<ruby>帰<rt>かえ</rt></ruby>る。<ruby>人<rt>ひと</rt></ruby><ruby>皆<rt>みな</rt></ruby><ruby>之<rt>これ</rt></ruby>を<ruby>賀<rt>が</rt></ruby>す。<ruby>其<rt>そ</rt></ruby>の<ruby>父<rt>ちち</rt></ruby><ruby>曰<rt>いわ</rt></ruby>く、「<ruby>此<rt>これ</rt></ruby><ruby>何<rt>なん</rt></ruby>ぞ<ruby>遽<rt>にわ</rt></ruby>かに<ruby>禍<rt>わざわい</rt></ruby>と<ruby>為<rt>な</rt></ruby>らざらんや」と。",
+        "modern": "数ヶ月後、逃げた馬が立派な外国の馬を連れて帰ってきた。みんながお祝いすると、おじいさんは言った。「これがどうして災いにならないと言い切れるだろうか（いや、災いになるかもしれない）。」その後、息子がその馬から落ちて足を骨折したけど、そのおかげで戦争に行かずに済み、命拾いをしたんだ。",
+        "commentary": "馬が帰ってきてラッキー！と思ったら、骨折してアンラッキー。でも、その骨折のおかげで戦争に行かずに済んで命が助かった。まさに幸と不幸は表裏一体だね。",
+        "audioFile": "episodes/student_08_saiougauma/audio/04_modern.m4a",
+        "speechText": "続いて現代語訳です。すうげついて、そのうま、このしゅんばをひきいてかえる。ひとみなこれをがす。そのちちいわく、これなんぞにわかにわざわいとならざらんや、と。現代語訳はこうなるよ。数ヶ月後、逃げた馬が立派な外国の馬を連れて帰ってきた。みんながお祝いすると、おじいさんは言った。これがどうして災いにならないと言い切れるだろうか。その後、息子がその馬から落ちて足を骨折したけど、そのおかげで戦争に行かずに済み、命拾いをしたんだ。馬が帰ってきてラッキーと思ったら、骨折してアンラッキー。でも、その骨折のおかげで戦争に行かずに済んで命が助かった。まさに幸と不幸は表裏一体だね。",
+        "estimatedSeconds": 57,
+        "audioReady": true
+      },
+      {
+        "id": "05_review",
+        "stepType": "review",
+        "numberLabel": "STEP 5",
+        "title": "日常あるあるでおさらい！",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "最初の話に戻るけど、もし今日、忘れ物をして怒られたとしても、それがきっかけで「次は絶対忘れない！」って習慣がついて、将来の大きな成功につながるかもしれない。そう考えたら、今の小さな失敗も怖くないよね。人生、何がどう転ぶか最後までわからない。だからこそ、ポジティブに楽しんでいこう！",
+        "takeaway": "「塞翁が馬」：幸も不幸も、人生のスパイス。今の結果に一喜一憂しすぎないで！",
+        "audioFile": "episodes/student_08_saiougauma/audio/05_review.m4a",
+        "speechText": "最初の話に戻るけど、もし今日、忘れ物をして怒られたとしても、それがきっかけで、次は絶対忘れない、って習慣がついて、将来の大きな成功につながるかもしれない。そう考えたら、今の小さな失敗も怖くないよね。人生、何がどう転ぶか最後までわからない。だからこそ、ポジティブに楽しんでいこう。塞翁が馬。幸も不幸も、人生のスパイス。今の結果に一喜一憂しすぎないで。",
+        "estimatedSeconds": 35,
+        "audioReady": true
+      }
+    ],
+    "audience": "student",
+    "partIndex": 1,
+    "partTotal": 1,
+    "defaultVoice": "Aoede",
+    "createdAt": "2026-12-29",
+    "ttsStylePrompt": "warm, bright, natural, friendly radio host, engaging pace",
+    "groundingSources": [
+      {
+        "title": "Wikisource: 淮南子",
+        "url": "https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90"
+      }
+    ],
+    "estimatedChars": 1004,
+    "estimatedMinutes": 4
+  },
+  "student_09_shimensoka": {
+    "id": "student_09_shimensoka",
+    "series": "中学漢文：故事成語スタート",
+    "seriesReading": "ちゅうがくかんぶん、こじせいごスタート",
+    "episodeNumber": "Vol.9",
+    "title": "四面楚歌",
+    "titleReading": "しめんそか",
+    "subtitle": "クラスの意見が全員反対！そんな時の絶体絶命回避術",
+    "source": "『史記』項羽本紀",
+    "chapters": [
+      {
+        "id": "01_aruaru",
+        "stepType": "aruaru",
+        "numberLabel": "STEP 1",
+        "title": "クラスの話し合いで、気づいたら完全アウェー！？",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "ねえ、経験ない？クラスのグループワークで「これ良くない？」って提案したのに、気づいたら周りのメンバー全員が「えー、それ微妙じゃない？」って顔してて、完全に孤立しちゃったこと。あの時の「逃げ場がない！」っていうヒヤヒヤ感、まさに今日の故事成語そのものだよ。",
+        "audioFile": "episodes/student_09_shimensoka/audio/01_aruaru.m4a",
+        "speechText": "中学漢文、こじせいごスタート。今回は、ボリュウムきゅう、しめんそか。ねえ、経験ない？クラスのグループワークで、これ良くない？って提案したのに、気づいたら周りのメンバー全員が、えー、それ微妙じゃない？って顔してて、完全に孤立しちゃったこと。あの時の、逃げ場がないっていうヒヤヒヤ感、まさに今日の故事成語そのものだよ。",
+        "estimatedSeconds": 31,
+        "audioReady": true
+      },
+      {
+        "id": "02_idiom",
+        "stepType": "idiom",
+        "numberLabel": "STEP 2",
+        "title": "今日のことば：四面楚歌",
+        "idiom": {
+          "word": "四面楚歌",
+          "reading": "しめんそか",
+          "coreMeaning": "周囲がすべて敵や反対者ばかりで、孤立無援の状態。"
+        },
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "中国の歴史上、最強と言われた英雄・項羽（こうう）が、ライバルの劉邦（りゅうほう）に追い詰められた時のエピソード。敵の陣営から故郷の歌が聞こえてきて、「あ、もうダメだ…」と悟った絶望的な状況から生まれた言葉なんだ。",
+        "audioFile": "episodes/student_09_shimensoka/audio/02_idiom.m4a",
+        "speechText": "今日のことば、しめんそか。意味は、周囲がすべて敵や反対者ばかりで、孤立無援の状態のこと。中国の歴史上、最強と言われた英雄、こううが、ライバルのりゅうほうに追い詰められた時のエピソード。敵の陣営から故郷の歌が聞こえてきて、あ、もうダメだ、と悟った絶望的な状況から生まれた言葉なんだ。",
+        "estimatedSeconds": 28,
+        "audioReady": true
+      },
+      {
+        "id": "03_reading",
+        "stepType": "reading",
+        "numberLabel": "STEP 3",
+        "title": "原文と読み下し文＆ドヤ顔ポイント",
+        "original": "漢兵已略地，四方楚歌聲；大王意氣盡，賤妾何聊生。",
+        "kakikudashi": "漢兵已に地を略し、四方楚歌の声なり。大王意気尽きたり、賤妾何ぞ生を聊（たの）しまん。",
+        "kakikudashiRuby": "漢兵<rt>かんぺい</rt>已<rt>すで</rt>に地を略<rt>りゃく</rt>し、四方<rt>しほう</rt>楚歌<rt>そか</rt>の声<rt>こえ</rt>なり。大王<rt>だいおう</rt>意気<rt>いき</rt>尽<rt>つ</rt>きたり、賤妾<rt>せんしょう</rt>何ぞ<rt>なんぞ</rt>生<rt>せい</rt>を聊<rt>たの</rt>しまん。",
+        "glossary": [
+          {
+            "term": "漢兵",
+            "reading": "かんぺい",
+            "meaning": "劉邦が率いる軍隊のこと。"
+          },
+          {
+            "term": "略地",
+            "reading": "りゃくち",
+            "meaning": "土地を攻略して奪うこと。"
+          },
+          {
+            "term": "楚歌",
+            "reading": "そか",
+            "meaning": "項羽の故郷である「楚」の国の歌。"
+          },
+          {
+            "term": "意気",
+            "reading": "いき",
+            "meaning": "気力や精神。やる気。"
+          },
+          {
+            "term": "賤妾",
+            "reading": "せんしょう",
+            "meaning": "自分自身をへりくだっていう言葉。ここでは虞美人。"
+          },
+          {
+            "term": "聊",
+            "reading": "たのしむ",
+            "meaning": "ここでは「生きる楽しみがあるだろうか（いやない）」という反語。"
+          }
+        ],
+        "modern": "",
+        "commentary": "ドヤ顔ポイント！まず「略地」は単に土地を奪うこと。「意気尽きたり」は気力が尽きた状態。そして「賤妾」は、女性が自分を謙遜して呼ぶ言葉。テストで「何ぞ～ん」とあったら「どうして～か、いや～ない」という反語の形！これを知ってると、古文の先生も「おっ」ってなるよ。",
+        "audioFile": "episodes/student_09_shimensoka/audio/03_reading.m4a",
+        "speechText": "それでは、読み下し文を聴いてみましょう。かんぺい、すでに、ちを、りゃくし、しほう、そかの、こえなり。だいおう、いき、つきたり、せんしょう、なんぞ、せいを、たのしまん。ドヤ顔ポイント！まず、りゃくち、は単に土地を奪うこと。いきつきたり、は気力が尽きた状態。そして、せんしょう、は、女性が自分を謙遜して呼ぶ言葉。テストで、なんぞ、とあったら、どうして～か、いや～ない、という反語の形！これを知ってると、古文の先生も、おっ、ってなるよ。",
+        "estimatedSeconds": 43,
+        "audioReady": true
+      },
+      {
+        "id": "04_modern",
+        "stepType": "modern",
+        "numberLabel": "STEP 4",
+        "title": "現代語訳でストーリーをつかむ",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "「漢の軍勢がすでに土地を攻略してしまい、四方から楚の国の歌が聞こえてきます。大王（項羽）の気力も尽きてしまったようです。私（虞美人）に、どうして生きる楽しみがあるでしょうか（いや、もうありません）。」",
+        "commentary": "敵陣から故郷の歌が聞こえてくるなんて、心理的に追い詰められるよね。項羽の最期を悟った虞美人の悲痛なセリフだよ。",
+        "audioFile": "episodes/student_09_shimensoka/audio/04_modern.m4a",
+        "speechText": "続いて現代語訳です。かんのぐんぜいが、すでに土地をこうりゃくしてしまい、四方から、そ、の国の歌が聞こえてきます。だいおう、こうう、の気力も尽きてしまったようです。私、ぐびじん、に、どうして生きる楽しみがあるでしょうか。いや、もうありません。敵陣から故郷の歌が聞こえてくるなんて、心理的に追い詰められるよね。こううの最期を悟った、ぐびじん、の悲痛なセリフだよ。",
+        "estimatedSeconds": 36,
+        "audioReady": true
+      },
+      {
+        "id": "05_review",
+        "stepType": "review",
+        "numberLabel": "STEP 5",
+        "title": "日常あるあるでおさらい！",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "さっきのグループワークの話に戻るけど、もし「四面楚歌」になっちゃったら、無理に戦わずに「なるほど、みんなはそう考えるんだね！」って一度引くのも賢い戦略だよ。歴史の英雄も、時には引く勇気が必要だったのかもね。明日もポジティブにいこう！",
+        "takeaway": "四面楚歌＝周りが敵だらけ！そんな時は一旦引いて冷静になろう。",
+        "audioFile": "episodes/student_09_shimensoka/audio/05_review.m4a",
+        "speechText": "さっきのグループワークの話に戻るけど、もし、しめんそか、になっちゃったら、無理に戦わずに、なるほど、みんなはそう考えるんだね、って一度引くのも賢い戦略だよ。歴史の英雄も、時には引く勇気が必要だったのかもね。明日もポジティブにいこう！おさらいです。しめんそか、とは、周りが敵だらけ！そんな時は一旦引いて冷静になろう。",
+        "estimatedSeconds": 31,
+        "audioReady": true
+      }
+    ],
+    "audience": "student",
+    "partIndex": 1,
+    "partTotal": 1,
+    "defaultVoice": "Aoede",
+    "createdAt": "2026-12-29",
+    "ttsStylePrompt": "warm, bright, natural, friendly radio host, engaging pace",
+    "groundingSources": [
+      {
+        "title": "Wikisource: 書史記項羽高祖本紀後",
+        "url": "https://zh.wikisource.org/wiki/%E6%9B%B8%E5%8F%B2%E8%A8%98%E9%A0%85%E7%BE%BD%E9%AB%98%E7%A5%96%E6%9C%AC%E7%B4%80%E5%BE%8C"
+      },
+      {
+        "title": "Wikisource: 楚漢春秋佚文",
+        "url": "https://zh.wikisource.org/wiki/%E6%A5%9A%E6%BC%A2%E6%98%A5%E7%A7%8B%E4%BD%9A%E6%96%87"
+      },
+      {
+        "title": "Wikisource: 括地志輯校/003",
+        "url": "https://zh.wikisource.org/wiki/%E6%8B%AC%E5%9C%B0%E5%BF%97%E8%BC%AF%E6%A0%A1/003"
+      }
+    ],
+    "estimatedChars": 848,
+    "estimatedMinutes": 3
   }
 };

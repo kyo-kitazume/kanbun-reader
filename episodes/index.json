@@ -103,6 +103,32 @@
       "partTotal": 1,
       "estimatedMinutes": 6,
       "path": "episodes/student_06_chosanboshi/episode.json"
+    },
+    {
+      "id": "student_08_saiougauma",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.8",
+      "title": "塞翁が馬（さいおうがうま）",
+      "subtitle": "最悪のハプニングが、最高のラッキーに変わる瞬間",
+      "source": "『淮南子』人間訓",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 4,
+      "path": "episodes/student_08_saiougauma/episode.json"
+    },
+    {
+      "id": "student_09_shimensoka",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.9",
+      "title": "四面楚歌",
+      "subtitle": "クラスの意見が全員反対！そんな時の絶体絶命回避術",
+      "source": "『史記』項羽本紀",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 3,
+      "path": "episodes/student_09_shimensoka/episode.json"
     }
   ]
 }

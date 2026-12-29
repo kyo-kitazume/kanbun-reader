@@ -1,0 +1,129 @@
+{
+  "id": "student_08_saiougauma",
+  "series": "中学漢文：故事成語スタート",
+  "seriesReading": "ちゅうがくかんぶん、こじせいごスタート",
+  "episodeNumber": "Vol.8",
+  "title": "塞翁が馬（さいおうがうま）",
+  "titleReading": "さいおうがうま",
+  "subtitle": "最悪のハプニングが、最高のラッキーに変わる瞬間",
+  "source": "『淮南子』人間訓",
+  "chapters": [
+    {
+      "id": "01_aruaru",
+      "stepType": "aruaru",
+      "numberLabel": "STEP 1",
+      "title": "テストの失敗、実はチャンス？",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "ねえ、こんな経験ない？テストでケアレスミスをして「もう最悪！」って落ち込んでたのに、そのミスのおかげで先生が丁寧に解説してくれて、結果的に苦手だった単元が完璧に理解できたこと。あるいは、電車に乗り遅れたおかげで、偶然推しの広告を見つけてテンション爆上がりしたとか。一見「不幸」に見えることが、実は「幸運」の入り口だったりする。今日はそんな不思議な運命の話だよ。",
+      "audioFile": "episodes/student_08_saiougauma/audio/01_aruaru.m4a",
+      "speechText": "中学漢文、故事成語スタート。第８回、塞翁が馬。ねえ、こんな経験ない？テストでケアレスミスをして、もう最悪って落ち込んでたのに、そのミスのおかげで先生が丁寧に解説してくれて、結果的に苦手だった単元が完璧に理解できたこと。あるいは、電車に乗り遅れたおかげで、偶然推しの広告を見つけてテンション爆上がりしたとか。一見、不幸に見えることが、実は幸運の入り口だったりする。今日はそんな不思議な運命の話だよ。",
+      "estimatedSeconds": 40,
+      "audioReady": true
+    },
+    {
+      "id": "02_idiom",
+      "stepType": "idiom",
+      "numberLabel": "STEP 2",
+      "title": "今日のことば：塞翁が馬",
+      "idiom": {
+        "word": "塞翁が馬",
+        "reading": "さいおうがうま",
+        "coreMeaning": "人生の幸・不幸は予測できず、変化し続けるものだということ。"
+      },
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "中国の古い書物『淮南子（えなんじ）』に出てくるお話。国境近くに住むおじいさんの馬が逃げ出したことから始まる、人生の不思議な巡り合わせを描いた物語だよ。",
+      "audioFile": "episodes/student_08_saiougauma/audio/02_idiom.m4a",
+      "speechText": "今日のことばは、塞翁が馬。さいおうがうま。意味は、人生の幸、不幸は予測できず、変化し続けるものだということ。中国の古い書物、えなんじに出てくるお話。国境近くに住むおじいさんの馬が逃げ出したことから始まる、人生の不思議な巡り合わせを描いた物語だよ。",
+      "estimatedSeconds": 25,
+      "audioReady": true
+    },
+    {
+      "id": "03_reading",
+      "stepType": "reading",
+      "numberLabel": "STEP 3",
+      "title": "原文と読み下し文＆ドヤ顔ポイント",
+      "original": "近塞上之人、有善術者、馬無故亡而入胡。人皆吊之。其父曰、「此何遽不為福乎？」",
+      "kakikudashi": "塞上の人に、善術者有り。馬無故に亡げて胡に入（い）る。人皆之を吊（とむら）ふ。其の父曰く、「此れ何ぞ遽（にわ）かに福と為らざらんや」と。",
+      "kakikudashiRuby": "<ruby>塞上<rt>さいじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に、<ruby>善術者<rt>ぜんじゅつしゃ</rt></ruby>有り。<ruby>馬<rt>うま</rt></ruby><ruby>無故<rt>むこ</rt></ruby>に<ruby>亡<rt>に</rt></ruby>げて<ruby>胡<rt>こ</rt></ruby>に<ruby>入<rt>い</rt></ruby>る。<ruby>人<rt>ひと</rt></ruby><ruby>皆<rt>みな</rt></ruby><ruby>之<rt>これ</rt></ruby>を<ruby>吊<rt>とむら</rt></ruby>ふ。<ruby>其<rt>そ</rt></ruby>の<ruby>父<rt>ちち</rt></ruby><ruby>曰<rt>いわ</rt></ruby>く、「<ruby>此<rt>これ</rt></ruby><ruby>何<rt>なん</rt></ruby>ぞ<ruby>遽<rt>にわ</rt></ruby>かに<ruby>福<rt>ふく</rt></ruby>と<ruby>為<rt>な</rt></ruby>らざらんや」と。",
+      "glossary": [
+        {
+          "term": "塞上",
+          "reading": "さいじょう",
+          "meaning": "国境のとりで近く。"
+        },
+        {
+          "term": "胡",
+          "reading": "こ",
+          "meaning": "中国の北方に住む異民族の地。"
+        },
+        {
+          "term": "吊",
+          "reading": "とむらう",
+          "meaning": "不幸を慰めること。"
+        },
+        {
+          "term": "何遽",
+          "reading": "なんぞにわかに",
+          "meaning": "どうしてすぐに〜だろうか（いや、そうとは限らない）。"
+        }
+      ],
+      "modern": "",
+      "commentary": "ここでドヤ顔ポイント！「吊」は現代語の「つるす」じゃなくて「お悔やみ・慰問」のこと。そして「何遽（なんぞにわかに）〜ざらんや」は、「どうしてすぐに〜と言い切れるだろうか、いや、まだわからないよ！」という、漢文特有の反語の形。このおじいさん、めちゃくちゃ冷静でかっこいいよね。",
+      "audioFile": "episodes/student_08_saiougauma/audio/03_reading.m4a",
+      "speechText": "それでは、読み下し文を聴いてみましょう。さいじょうのひとに、ぜんじゅつしゃあり。うまむこににげてこにいる。ひとみなこれをとむらふ。そのちちいわく、これなんぞにわかにふくとならざらんや、と。ここでドヤ顔ポイント。吊は、現代語のつるすじゃなくて、お悔やみや慰問のこと。そして、なんぞにわかに、ふくとならざらんや、は、どうしてすぐに福と言い切れるだろうか、いや、まだわからないよ、という、漢文特有の反語の形。このおじいさん、めちゃくちゃ冷静でかっこいいよね。",
+      "estimatedSeconds": 45,
+      "audioReady": true
+    },
+    {
+      "id": "04_modern",
+      "stepType": "modern",
+      "numberLabel": "STEP 4",
+      "title": "現代語訳でストーリーをつかむ",
+      "original": "居数月、其馬将胡駿馬而帰。人皆賀之。其父曰、「此何遽不能為禍乎？」",
+      "kakikudashi": "数月居て、其の馬、胡の駿馬を将（ひき）ゐて帰る。人皆之を賀（が）す。其の父曰く、「此れ何ぞ遽かに禍と為らざらんや」と。",
+      "kakikudashiRuby": "<ruby>数月<rt>すうげつ</rt></ruby><ruby>居<rt>い</rt></ruby>て、<ruby>其<rt>そ</rt></ruby>の<ruby>馬<rt>うま</rt></ruby>、<ruby>胡<rt>こ</rt></ruby>の<ruby>駿馬<rt>しゅんば</rt></ruby>を<ruby>将<rt>ひき</rt></ruby>ゐて<ruby>帰<rt>かえ</rt></ruby>る。<ruby>人<rt>ひと</rt></ruby><ruby>皆<rt>みな</rt></ruby><ruby>之<rt>これ</rt></ruby>を<ruby>賀<rt>が</rt></ruby>す。<ruby>其<rt>そ</rt></ruby>の<ruby>父<rt>ちち</rt></ruby><ruby>曰<rt>いわ</rt></ruby>く、「<ruby>此<rt>これ</rt></ruby><ruby>何<rt>なん</rt></ruby>ぞ<ruby>遽<rt>にわ</rt></ruby>かに<ruby>禍<rt>わざわい</rt></ruby>と<ruby>為<rt>な</rt></ruby>らざらんや」と。",
+      "modern": "数ヶ月後、逃げた馬が立派な外国の馬を連れて帰ってきた。みんながお祝いすると、おじいさんは言った。「これがどうして災いにならないと言い切れるだろうか（いや、災いになるかもしれない）。」その後、息子がその馬から落ちて足を骨折したけど、そのおかげで戦争に行かずに済み、命拾いをしたんだ。",
+      "commentary": "馬が帰ってきてラッキー！と思ったら、骨折してアンラッキー。でも、その骨折のおかげで戦争に行かずに済んで命が助かった。まさに幸と不幸は表裏一体だね。",
+      "audioFile": "episodes/student_08_saiougauma/audio/04_modern.m4a",
+      "speechText": "続いて現代語訳です。すうげついて、そのうま、このしゅんばをひきいてかえる。ひとみなこれをがす。そのちちいわく、これなんぞにわかにわざわいとならざらんや、と。現代語訳はこうなるよ。数ヶ月後、逃げた馬が立派な外国の馬を連れて帰ってきた。みんながお祝いすると、おじいさんは言った。これがどうして災いにならないと言い切れるだろうか。その後、息子がその馬から落ちて足を骨折したけど、そのおかげで戦争に行かずに済み、命拾いをしたんだ。馬が帰ってきてラッキーと思ったら、骨折してアンラッキー。でも、その骨折のおかげで戦争に行かずに済んで命が助かった。まさに幸と不幸は表裏一体だね。",
+      "estimatedSeconds": 57,
+      "audioReady": true
+    },
+    {
+      "id": "05_review",
+      "stepType": "review",
+      "numberLabel": "STEP 5",
+      "title": "日常あるあるでおさらい！",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "最初の話に戻るけど、もし今日、忘れ物をして怒られたとしても、それがきっかけで「次は絶対忘れない！」って習慣がついて、将来の大きな成功につながるかもしれない。そう考えたら、今の小さな失敗も怖くないよね。人生、何がどう転ぶか最後までわからない。だからこそ、ポジティブに楽しんでいこう！",
+      "takeaway": "「塞翁が馬」：幸も不幸も、人生のスパイス。今の結果に一喜一憂しすぎないで！",
+      "audioFile": "episodes/student_08_saiougauma/audio/05_review.m4a",
+      "speechText": "最初の話に戻るけど、もし今日、忘れ物をして怒られたとしても、それがきっかけで、次は絶対忘れない、って習慣がついて、将来の大きな成功につながるかもしれない。そう考えたら、今の小さな失敗も怖くないよね。人生、何がどう転ぶか最後までわからない。だからこそ、ポジティブに楽しんでいこう。塞翁が馬。幸も不幸も、人生のスパイス。今の結果に一喜一憂しすぎないで。",
+      "estimatedSeconds": 35,
+      "audioReady": true
+    }
+  ],
+  "audience": "student",
+  "partIndex": 1,
+  "partTotal": 1,
+  "defaultVoice": "Aoede",
+  "createdAt": "2026-12-29",
+  "ttsStylePrompt": "warm, bright, natural, friendly radio host, engaging pace",
+  "groundingSources": [
+    {
+      "title": "Wikisource: 淮南子",
+      "url": "https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90"
+    }
+  ],
+  "estimatedChars": 1004,
+  "estimatedMinutes": 4
+}
