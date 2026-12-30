@@ -1,0 +1,142 @@
+{
+  "id": "student_11_gashinshotan",
+  "series": "中学漢文：故事成語スタート",
+  "seriesReading": "ちゅうがくかんぶん こじせいごスタート",
+  "episodeNumber": "Vol.11",
+  "title": "臥薪嘗胆（がしんしょうたん）",
+  "titleReading": "がしんしょうたん",
+  "subtitle": "部活の試合の悔しさをバネにする！リベンジを誓う放課後の物語",
+  "source": "『史記』巻四十一・越王勾踐世家第十一",
+  "chapters": [
+    {
+      "id": "01_aruaru",
+      "stepType": "aruaru",
+      "numberLabel": "STEP 1",
+      "title": "あのときの悔しさ、絶対忘れないから！",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "ねえ、みんな。部活の大会や定期テストで、「うわ、あと一歩で負けた…！」っていう悔しい思いをしたこと、ない？私、この前の校内テストであと2点足りなくて学年トップを逃したとき、悔しすぎて帰りの電車でスマホのメモに「次こそ絶対リベンジする！」ってガッツリ書き込んじゃった。今日は、そんな「絶対に負けられない戦いのために、あえて自分を追い込んで努力し続ける」あの言葉のルーツに迫るよ！",
+      "audioFile": "episodes/student_11_gashinshotan/audio/01_aruaru.m4a",
+      "speechText": "中学漢文、故事成語スタート。ちゅうがくかんぶん こじせいごスタート。Vol.11、臥薪嘗胆。がしんしょうたん。部活の試合の悔しさをバネにする、リベンジを誓う放課後の物語。ねえ、みんな。部活の大会や定期テストで、うわ、あと一歩で負けたっていう悔しい思いをしたこと、ない？私、この前の校内テストであと二点足りなくて学年トップを逃したとき、悔しすぎて帰りの電車でスマホのメモに、次こそ絶対リベンジするってガッツリ書き込んじゃった。今日は、そんな、絶対に負けられない戦いのために、あえて自分を追い込んで努力し続けるあの言葉のルーツに迫るよ。",
+      "estimatedSeconds": 53,
+      "audioReady": true
+    },
+    {
+      "id": "02_idiom",
+      "stepType": "idiom",
+      "numberLabel": "STEP 2",
+      "title": "今日のことば：臥薪嘗胆",
+      "idiom": {
+        "word": "臥薪嘗胆",
+        "reading": "がしんしょうたん",
+        "coreMeaning": "将来の成功を期して、苦難に耐え忍び、努力を重ねること。"
+      },
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "「臥薪嘗胆」、聞いたことあるよね。この言葉の舞台は、大昔の中国。国を滅ぼされ、死ぬほど恥ずかしい思いをした王様が、「この屈辱を絶対に忘れないぞ！」って、自分をめちゃくちゃ厳しい環境に置いてリベンジを誓った実話なんだ。かっこいいだけじゃなくて、執念がすごいの！",
+      "audioFile": "episodes/student_11_gashinshotan/audio/02_idiom.m4a",
+      "speechText": "今日のことば、がしんしょうたん。臥薪嘗胆。将来の成功を期して、苦難に耐え忍び、努力を重ねること。がしんしょうたん、聞いたことあるよね。この言葉の舞台は、大昔の中国。国を滅ぼされ、死ぬほど恥ずかしい思いをした王様が、この屈辱を絶対に忘れないぞって、自分をめちゃくちゃ厳しい環境に置いてリベンジを誓った実話なんだ。かっこいいだけじゃなくて、執念がすごいの。",
+      "estimatedSeconds": 35,
+      "audioReady": true
+    },
+    {
+      "id": "03_reading",
+      "stepType": "reading",
+      "numberLabel": "STEP 3",
+      "title": "原文と読み下し文＆ドヤ顔ポイント",
+      "original": "越王勾踐既歸國，身刻身苦，居處作臥，則設苦膽在其坐，坐臥即仰膽，飮食即嘗膽也。曰：「女忘會稽之恥邪？」",
+      "kakikudashi": "越王勾踐既に國に歸り、身を刻し身を苦しめ、居處作臥には、則ち苦膽を其の坐に設く。坐臥する即ち膽を仰ぎ、飮食する即ち膽を嘗むるなり。曰く、「女、會稽の恥を忘るるか」と。",
+      "kakikudashiRuby": "<ruby>越王<rt>えつおう</rt></ruby><ruby>勾踐<rt>こうせん</rt></ruby>既に<ruby>國<rt>くに</rt></ruby>に<ruby>歸<rt>かえ</rt></ruby>り、<ruby>身<rt>み</rt></ruby>を<ruby>刻<rt>こく</rt></ruby>し<ruby>身<rt>み</rt></ruby>を<ruby>苦<rt>くる</rt></ruby>しめ、<ruby>居處<rt>きょしょ</rt></ruby><ruby>作臥<rt>さくが</rt></ruby>には、<ruby>則<rt>すなわ</rt></ruby>ち<ruby>苦膽<rt>くたん</rt></ruby>を<ruby>其<rt>そ</rt></ruby>の<ruby>坐<rt>ざ</rt></ruby>に<ruby>設<rt>もう</rt></ruby>く。<ruby>坐臥<rt>ざが</rt></ruby>する<ruby>即<rt>すなわ</rt></ruby>ち<ruby>膽<rt>たん</rt></ruby>を<ruby>仰<rt>あお</rt></ruby>ぎ、<ruby>飮食<rt>いんしょく</rt></ruby>する<ruby>即ち<rt>すなわ</rt></ruby><ruby>膽<rt>たん</rt></ruby>を<ruby>嘗<rt>な</rt></ruby>むるなり。<ruby>曰<rt>いわ</rt></ruby>く、「<ruby>女<rt>なんぢ</rt></ruby>、<ruby>會稽<rt>かいけい</rt></ruby>の<ruby>恥<rt>はじ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>るるか」と。",
+      "glossary": [
+        {
+          "term": "越王勾踐",
+          "reading": "えつおう こうせん",
+          "meaning": "中国の昔の国「越」の王様。名前は勾踐。"
+        },
+        {
+          "term": "會稽",
+          "reading": "かいけい",
+          "meaning": "呉の軍隊にボロ負けして、山の上に追い詰められた地名。"
+        },
+        {
+          "term": "苦膽",
+          "reading": "くたん",
+          "meaning": "動物のすごく苦い「胆のう（きも）」。これを部屋に吊るした。"
+        },
+        {
+          "term": "女",
+          "reading": "なんぢ",
+          "meaning": "漢文で「お前」「あなた」を指す二人称代名詞。"
+        },
+        {
+          "term": "嘗む",
+          "reading": "なむ",
+          "meaning": "舌先につけて味をみる、なめるという意味の動詞。"
+        }
+      ],
+      "modern": "",
+      "commentary": "ここでドヤ顔ポイント！登場する「越王勾踐」は、大敗して「會稽」っていう山に追い詰められ、命からがら国に戻った人。「身を刻し身を苦しめ」ってある通り、わざと自分に厳しい試練を与えたの。部屋のなかに動物の「苦膽（めちゃくちゃ苦い内臓）」をぶら下げて、座る時も寝転ぶ時もそれを見て、ごはんを食べる時もその苦い胆をペロリとなめて、「おい、あのときの悔しさを忘れたのか！？」って毎日自分に問いかけていたんだよ。ちなみに「臥薪（薪の上で寝る）」のほうは、このあとライバル国の故事と混ざって定着した言葉なんだ。すごい執念だよね！",
+      "audioFile": "episodes/student_11_gashinshotan/audio/03_reading.m4a",
+      "speechText": "それでは、読み下し文を聴いてみましょう。えつおう こうせん すでに くにに かえり、みを こくし みを くるしめ、きょしょ さくが には、すなわち くたんを その ざに もうく。ざがする すなわち たんを あおぎ、いんしょくする すなわち たんを なむるなり。いわく、なんぢ、かいけいの はじを わす るるかと。ここでドヤ顔ポイント。登場する、えつおう こうせん は、大敗して、かいけい っていう山に追い詰められ、命からがら国に戻った人。みを こくし みを くるしめ ってある通り、わざと自分に厳しい試練を与えたの。部屋のなかに動物の、くたん、めちゃくちゃ苦い内臓をぶら下げて、座る時も寝転ぶ時もそれを見て、ごはんを食べる時もその苦い胆をペロリとなめて、おい、あのときの悔しさを忘れたのかって毎日自分に問いかけていたんだよ。ちなみに、がしん、薪の上で寝る、のほうは、このあとライバル国の故事と混ざって定着した言葉なんだ。すごい執念だよね。",
+      "estimatedSeconds": 78,
+      "audioReady": true
+    },
+    {
+      "id": "04_modern",
+      "stepType": "modern",
+      "numberLabel": "STEP 4",
+      "title": "現代語訳でストーリーをつかむ",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "越の王である勾踐が国に帰ってからというもの、自分の心身をめちゃくちゃ痛めつけ、普段の生活でも座る場所や寝る場所にものすごく苦い胆を置いていた。座ったり寝たりする時にはその胆を見上げ、ごはんを食べる時にはその胆をなめていた。そして、「お前は會稽の山で味わったあの恥ずかしさを忘れたのか！いや、忘れていないはずだ！」と自分を鼓舞し続けたのである。",
+      "commentary": "",
+      "audioFile": "episodes/student_11_gashinshotan/audio/04_modern.m4a",
+      "speechText": "続いて現代語訳です。えつの おう である こうせん が 国に帰ってからというもの、自分の心身をめちゃくちゃ痛めつけ、普段の生活でも座る場所や寝る場所にものすごく苦い胆を置いていた。座ったり寝たりする時にはその胆を見上げ、ごはんを食べる時にはその胆をなめていた。そして、お前は かいけい の山で味わったあの恥ずかしさを忘れたのか、いや、忘れていないはずだ、と自分を鼓舞し続けたのである。",
+      "estimatedSeconds": 37,
+      "audioReady": true
+    },
+    {
+      "id": "05_review",
+      "stepType": "review",
+      "numberLabel": "STEP 5",
+      "title": "日常あるあるでおさらい！",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "どう？王様レベルのガッツを見ると、私たちのテストや部活の悔しさなんて、まだまだこれから巻き返せるって思えてこない？夜21時のスマホ制限になる前に、今日の復習ノートをサクッと見直して、自分の「リベンジ目標」を心の中で誓っちゃおう。悔しさをエネルギーに変えるって、最高に知的でカッコいい生き方だよね！",
+      "takeaway": "「臥薪嘗胆」：あのときの悔しさをエネルギーに変えて、次の勝利を掴み取れ！",
+      "audioFile": "episodes/student_11_gashinshotan/audio/05_review.m4a",
+      "speechText": "どう。王様レベルのガッツを見ると、私たちのテストや部活の悔しさなんて、まだまだこれから巻き返せるって思えてこない？夜二十時のスマホ制限になる前に、今日の復習ノートをサクッと見直して、自分のリベンジ目標を心の中で誓っちゃおう。悔しさをエネルギーに変えるって、最高に知的でカッコいい生き方だよね。がしんしょうたん。あのときの悔しさをエネルギーに変えて、次の勝利を掴み取れ。",
+      "estimatedSeconds": 37,
+      "audioReady": true
+    }
+  ],
+  "audience": "student",
+  "partIndex": 1,
+  "partTotal": 1,
+  "defaultVoice": "Aoede",
+  "createdAt": "2026-12-30",
+  "ttsStylePrompt": "warm, bright, natural, friendly radio host, engaging pace",
+  "groundingSources": [
+    {
+      "title": "Wikisource: 史記三家註",
+      "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%E4%B8%89%E5%AE%B6%E8%A8%BB"
+    },
+    {
+      "title": "Wikisource: 史記 (四庫全書本)/卷四十一考證",
+      "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7%E5%9B%9B%E5%8D%81%E4%B8%80%E8%80%83%E8%AD%89"
+    },
+    {
+      "title": "Wikisource: 史記 (四庫全書本)/卷066",
+      "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7066"
+    }
+  ],
+  "estimatedChars": 1200,
+  "estimatedMinutes": 4
+}

@@ -129,6 +129,45 @@
       "partTotal": 1,
       "estimatedMinutes": 3,
       "path": "episodes/student_09_shimensoka/episode.json"
+    },
+    {
+      "id": "student_07_toranoi",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.7",
+      "title": "虎の威を借る狐",
+      "subtitle": "すごい先輩や人気者の名前を出して、急に強気になってしまう瞬間",
+      "source": "『戰國策』楚策一",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 7,
+      "path": "episodes/student_07_toranoi/episode.json"
+    },
+    {
+      "id": "student_10_haisuinojin",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.10",
+      "title": "背水の陣",
+      "subtitle": "逃げ道をゼロにして、やる気スイッチを強制ONにする瞬間",
+      "source": "『史記』卷九十二・淮陰侯列傳",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 6,
+      "path": "episodes/student_10_haisuinojin/episode.json"
+    },
+    {
+      "id": "student_11_gashinshotan",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.11",
+      "title": "臥薪嘗胆（がしんしょうたん）",
+      "subtitle": "部活の試合の悔しさをバネにする！リベンジを誓う放課後の物語",
+      "source": "『史記』巻四十一・越王勾踐世家第十一",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 4,
+      "path": "episodes/student_11_gashinshotan/episode.json"
     }
   ]
 }
