@@ -168,6 +168,32 @@
       "partTotal": 1,
       "estimatedMinutes": 4,
       "path": "episodes/student_11_gashinshotan/episode.json"
+    },
+    {
+      "id": "student_12_keikogyugo",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.12",
+      "title": "鶏口となるも牛後となるなかれ",
+      "subtitle": "大きな組織の端っこより、小さなチームの主役であれ！",
+      "source": "『史記』巻六十九・蘇秦列伝第九",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 6,
+      "path": "episodes/student_12_keikogyugo/episode.json"
+    },
+    {
+      "id": "student_13_keisetsu",
+      "audience": "student",
+      "series": "中学漢文：故事成語スタート",
+      "episodeNumber": "Vol.13",
+      "title": "蛍雪の功（晋書）",
+      "subtitle": "暗闇に光るホタル、スキマ時間を味方につける努力の天才",
+      "source": "『晉書』卷八十三 車胤傳",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 5,
+      "path": "episodes/student_13_keisetsu/episode.json"
     }
   ]
 }
