@@ -194,6 +194,45 @@
       "partTotal": 1,
       "estimatedMinutes": 5,
       "path": "episodes/student_13_keisetsu/episode.json"
+    },
+    {
+      "id": "student_14_rongo_manabi",
+      "audience": "student",
+      "series": "中学漢文：論語・名言スタート",
+      "episodeNumber": "Vol.14",
+      "title": "学而時習之",
+      "subtitle": "わからなかった問題が繋がる瞬間と、推しを語り合える放課後の尊さ",
+      "source": "『論語』學而第一",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 6,
+      "path": "episodes/student_14_rongo_manabi/episode.json"
+    },
+    {
+      "id": "student_15_rongo_konomu",
+      "audience": "student",
+      "series": "中学漢文：論語・名言スタート",
+      "episodeNumber": "Vol.15",
+      "title": "知之者不如好之者、好之者不如樂之者",
+      "subtitle": "義務感の「やらなきゃ」より推し活の「好き！」が最強な理由",
+      "source": "『論語』雍也第六",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 5,
+      "path": "episodes/student_15_rongo_konomu/episode.json"
+    },
+    {
+      "id": "student_16_rongo_onkochishin",
+      "audience": "student",
+      "series": "中学漢文：論語・名言スタート",
+      "episodeNumber": "Vol.16",
+      "title": "温故知新",
+      "subtitle": "昔のノートや名曲から新しいアイデアが閃く瞬間",
+      "source": "『論語』為政第二",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 4,
+      "path": "episodes/student_16_rongo_onkochishin/episode.json"
     }
   ]
 }
