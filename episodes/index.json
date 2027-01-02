@@ -233,6 +233,32 @@
       "partTotal": 1,
       "estimatedMinutes": 4,
       "path": "episodes/student_16_rongo_onkochishin/episode.json"
+    },
+    {
+      "id": "student_17_rongo_onore",
+      "audience": "student",
+      "series": "中学漢文：論語・名言スタート",
+      "episodeNumber": "Vol.17",
+      "title": "己の欲せざる所、人に施すこと勿れ",
+      "subtitle": "友達関係の最強ルールは、2500年前の孔子先生が教えてくれていた！",
+      "source": "『論語』衛靈公第十五",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 3,
+      "path": "episodes/student_17_rongo_onore/episode.json"
+    },
+    {
+      "id": "student_18_rongo_ayamachi",
+      "audience": "student",
+      "series": "中学漢文：論語・名言スタート",
+      "episodeNumber": "Vol.18",
+      "title": "過ちて改めざる、是を過ちと謂う",
+      "subtitle": "「まあいっか」が一番の失敗？自分をアップデートする魔法の言葉",
+      "source": "『論語』衛霊公第十五",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 3,
+      "path": "episodes/student_18_rongo_ayamachi/episode.json"
     }
   ]
 }

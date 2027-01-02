@@ -234,6 +234,32 @@ window.__KANBUN_INDEX__ = {
       "partTotal": 1,
       "estimatedMinutes": 4,
       "path": "episodes/student_16_rongo_onkochishin/episode.json"
+    },
+    {
+      "id": "student_17_rongo_onore",
+      "audience": "student",
+      "series": "中学漢文：論語・名言スタート",
+      "episodeNumber": "Vol.17",
+      "title": "己の欲せざる所、人に施すこと勿れ",
+      "subtitle": "友達関係の最強ルールは、2500年前の孔子先生が教えてくれていた！",
+      "source": "『論語』衛靈公第十五",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 3,
+      "path": "episodes/student_17_rongo_onore/episode.json"
+    },
+    {
+      "id": "student_18_rongo_ayamachi",
+      "audience": "student",
+      "series": "中学漢文：論語・名言スタート",
+      "episodeNumber": "Vol.18",
+      "title": "過ちて改めざる、是を過ちと謂う",
+      "subtitle": "「まあいっか」が一番の失敗？自分をアップデートする魔法の言葉",
+      "source": "『論語』衛霊公第十五",
+      "partIndex": 1,
+      "partTotal": 1,
+      "estimatedMinutes": 3,
+      "path": "episodes/student_18_rongo_ayamachi/episode.json"
     }
   ]
 };
@@ -2384,7 +2410,8 @@ window.__KANBUN_EPISODES__ = {
         "commentary": "ハイ、ここでドヤ顔ポイント！テストに出る漢字「説ふ（よろこぶ）」は、「説」の下に「ト」と「口」があるけど、意味は「悦び」と同じだから注意してね！それと「習う」は、今の「学校の授業をうける」って受動的な意味じゃなくて、鳥が何度も羽ばたきの練習をするみたいに、「自分で何度も実践して身につける」っていうアクティブな意味なんだよね。さらに、「朋（とも）」は同じ志を持つ仲間。遠くから友達が来てくれて語り合えるなんて、推し活仲間とカフェで盛り上がるのと同じくらい最高じゃん？そして最後、「人知らずして慍みず」は、SNSの「いいね」の数とか周りの評価なんて気にせず、自分の「わかった！」って感動を大事にできる人が本当の「君子（かっこいい大人）」だよって教えてくれてるの。すごくない？",
         "audioFile": "episodes/student_14_rongo_manabi/audio/03_reading.m4a",
         "speechText": "それでは、読み下し文を聴いてみましょう。し、いわく、まなびて、ときに、これをつなう、また、よろこふや。ゆうほう、より、えんぽう、きたる、また、たのしからずや。ひと、しらずして、うらみず、また、くんし、なるか。ハイ、ここでドヤ顔ポイント！テストに出る漢字の、説ふ、は、よろこぶ、と読みます。「悦び」と同じ意味だから注意してね！それと「習う」は、今の学校の授業をうけるって受動的な意味じゃなくて、鳥が何度も羽ばたきの練習をするみたいに、自分で何度も実践して身につけるっていうアクティブな意味なんだよね。さらに、「朋」は同じ志を持つ仲間。遠くから友達が来てくれて語り合えるなんて、推し活仲間とカフェで盛り上がるのと同じくらい最高じゃん？そして最後、人知らずして慍みず、は、えすねらの、いいね、の数とか周りの評価なんて気にせず、自分のわかったって感動を大事にできる人が本当の君子、かっこいい大人だよって教えてくれてるの。すごくない？",
-        "estimatedSeconds": 82
+        "estimatedSeconds": 82,
+        "audioReady": true
       },
       {
         "id": "04_modern",
@@ -2398,7 +2425,8 @@ window.__KANBUN_EPISODES__ = {
         "commentary": "",
         "audioFile": "episodes/student_14_rongo_manabi/audio/04_modern.m4a",
         "speechText": "続いて現代語訳です。先生、孔子、がおっしゃいました。学問を学び、それを折に触れてしっかり復習し、自分のものにしていく。なんと喜ばしいことではないか！志を同じくする友達が、遠いところからわざわざ会いに来てくれる。なんと楽しいことではないか！人が自分の実力を認めてくれなくても、いじけたり怒ったりしない。そんな人こそ、本当の教養ある立派な人間、君子、ではないだろうか！",
-        "estimatedSeconds": 36
+        "estimatedSeconds": 36,
+        "audioReady": true
       },
       {
         "id": "05_review",
@@ -2413,7 +2441,8 @@ window.__KANBUN_EPISODES__ = {
         "takeaway": "「わかった！」の瞬間と友達との語らいこそ、2500年前から続く最高の喜び！",
         "audioFile": "episodes/student_14_rongo_manabi/audio/05_review.m4a",
         "speechText": "さあ、電車の到着まであと少し！もう一度最初の日常に戻ってみよっか。リビングでワークの難問が解けて、よっしゃ、ってスッキリしたあの瞬間、そして放課後に友達と、ここ難しかったよねー！って盛り上がったあの尊い時間。あれこそが、にせんねんまえの孔子さまも言っていた、学びの喜び、がくにしてときにこれをならう、そのものなんだよね。スマホはにじゅういちじまでのルールだから夜更かしは厳禁だけど、夕方の健康的な時間にこういう、わかった、を積み重ねていけば、テスト勉強も推し活も最強に楽しくなっちゃうはず！じゃあ、今日も一日、ノリよく学校楽しんでいこー！わかったの瞬間と友達との語らいこそ、にせんねんまえから続く最高の喜び！",
-        "estimatedSeconds": 61
+        "estimatedSeconds": 61,
+        "audioReady": true
       }
     ],
     "audience": "student",
@@ -2727,5 +2756,285 @@ window.__KANBUN_EPISODES__ = {
     ],
     "estimatedChars": 1119,
     "estimatedMinutes": 4
+  },
+  "student_17_rongo_onore": {
+    "id": "student_17_rongo_onore",
+    "series": "中学漢文：論語・名言スタート",
+    "seriesReading": "ちゅうがくかんぶん、ろんご・めいげんスタート",
+    "episodeNumber": "Vol.17",
+    "title": "己の欲せざる所、人に施すこと勿れ",
+    "titleReading": "おのれのほっせざるところ、ひとにほどこすことなかれ",
+    "subtitle": "友達関係の最強ルールは、2500年前の孔子先生が教えてくれていた！",
+    "source": "『論語』衛靈公第十五",
+    "chapters": [
+      {
+        "id": "01_aruaru",
+        "stepType": "aruaru",
+        "numberLabel": "STEP 1",
+        "title": "「それ、自分が言われたら嫌じゃない？」",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "放課後の教室、友達が誰かの悪口で盛り上がっている時、ふと「あ、それ私に対しても言ってるかも？」ってモヤっとすること、あるよね。あるいは、自分がされて嫌だったことを、つい他の子にやってしまいそうになる瞬間。そんな時、心にブレーキをかけてくれる「最強のルール」を今日は紹介するよ。",
+        "audioFile": "episodes/student_17_rongo_onore/audio/01_aruaru.m4a",
+        "speechText": "中学漢文、ろんご・めいげんスタート。第十七回、おのれのほっせざるところ、ひとにほどこすことなかれ。放課後の教室、友達が誰かの悪口で盛り上がっている時、ふと、あ、それ私に対しても言ってるかも？ってモヤっとすること、あるよね。あるいは、自分がされて嫌だったことを、つい他の子にやってしまいそうになる瞬間。そんな時、心にブレーキをかけてくれる、最強のルールを今日は紹介するよ。",
+        "estimatedSeconds": 37,
+        "audioReady": true
+      },
+      {
+        "id": "02_idiom",
+        "stepType": "idiom",
+        "numberLabel": "STEP 2",
+        "title": "今日のことば：己の欲せざる所、人に施すこと勿れ",
+        "idiom": {
+          "word": "己の欲せざる所、人に施すこと勿れ",
+          "reading": "おのれのほっせざるところ、ひとにほどこすことなかれ",
+          "coreMeaning": "自分がされて嫌なことは、他人にもしちゃダメ。"
+        },
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "これは『論語』の中で、孔子先生の弟子である子貢（しこう）が「一生かけて守るべき言葉ってありますか？」と聞いた時の答えなんだ。シンプルだけど、人間関係の真理だよね。",
+        "audioFile": "episodes/student_17_rongo_onore/audio/02_idiom.m4a",
+        "speechText": "今日のことばは、おのれのほっせざるところ、ひとにほどこすことなかれ。意味は、自分がされて嫌なことは、他人にもしちゃダメ、ということ。これは論語の中で、孔子先生の弟子であるしこうが、一生かけて守るべき言葉ってありますか？と聞いた時の答えなんだ。シンプルだけど、人間関係の真理だよね。",
+        "estimatedSeconds": 28,
+        "audioReady": true
+      },
+      {
+        "id": "03_reading",
+        "stepType": "reading",
+        "numberLabel": "STEP 3",
+        "title": "原文と読み下し文＆ドヤ顔ポイント",
+        "original": "子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」",
+        "kakikudashi": "子貢問ひて曰はく、「一言にして以て終身之を行ふべき者有るか。」と。子曰はく、「其れ恕か。己の欲せざる所、人に施すこと勿れ。」と。",
+        "kakikudashiRuby": "<ruby>子貢<rt>しこう</rt></ruby>問ひて曰はく、「<ruby>一言<rt>いちげん</rt></ruby>にして以て<ruby>終身<rt>しゅうしん</rt></ruby>之を行ふべき者有るか。」と。子曰はく、「<ruby>其<rt>そ</rt></ruby>れ<ruby>恕<rt>じょ</rt></ruby>か。<ruby>己<rt>おのれ</rt></ruby>の<ruby>欲<rt>ほっ</rt></ruby>せざる<ruby>所<rt>ところ</rt></ruby>、人に<ruby>施<rt>ほどこ</rt></ruby>すこと<ruby>勿<rt>なか</rt></ruby>れ。」と。",
+        "glossary": [
+          {
+            "term": "子貢",
+            "reading": "しこう",
+            "meaning": "孔子の弟子の一人。商売上手で頭の回転が速いことで有名。"
+          },
+          {
+            "term": "終身",
+            "reading": "しゅうしん",
+            "meaning": "一生の間。死ぬまでずっと。"
+          },
+          {
+            "term": "恕",
+            "reading": "じょ",
+            "meaning": "思いやり。相手の立場になって考えること。"
+          },
+          {
+            "term": "施す",
+            "reading": "ほどこす",
+            "meaning": "与える、実行する。"
+          },
+          {
+            "term": "勿れ",
+            "reading": "なかれ",
+            "meaning": "〜してはいけない（禁止の助動詞）。"
+          }
+        ],
+        "modern": "",
+        "commentary": "ここで注目は『恕（じょ）』という言葉。これは「如（ごとし）」と「心」を合わせた字で、「相手の心を自分の心と同じように扱う」という意味なの。テストで「恕」の意味を聞かれたら「思いやり」って即答してね！",
+        "audioFile": "episodes/student_17_rongo_onore/audio/03_reading.m4a",
+        "speechText": "それでは、読み下し文を聴いてみましょう。しこう、とひていわく、いちげんにして、もってしゅうしん、これを、おこなうべきものあるか。し、いわく、それ、じょか。おのれの、ほっせざるところ、ひとに、ほどこすこと、なかれ。ここで注目は、じょという言葉。これは、如と心を合わせた字で、相手の心を自分の心と同じように扱うという意味なの。テストで、じょ、の意味を聞かれたら、思いやり、って即答してね。",
+        "estimatedSeconds": 38,
+        "audioReady": true
+      },
+      {
+        "id": "04_modern",
+        "stepType": "modern",
+        "numberLabel": "STEP 4",
+        "title": "現代語訳でストーリーをつかむ",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "子貢が孔子に尋ねました。「一生かけて守り続けるべき、たった一つの言葉はありますか？」孔子は答えました。「それは『恕（思いやり）』だ。自分がされて嫌なことは、他人にもしてはいけないよ。」",
+        "commentary": "孔子先生、めちゃくちゃシンプルに答えてるよね。でも、これって本当に難しいこと。だからこそ一生のテーマなんだね。",
+        "audioFile": "episodes/student_17_rongo_onore/audio/04_modern.m4a",
+        "speechText": "続いて現代語訳です。しこうが孔子に尋ねました。一生かけて守り続けるべき、たった一つの言葉はありますか？孔子は答えました。それは、じょ、つまり思いやりだ。自分がされて嫌なことは、他人にもしてはいけないよ。孔子先生、めちゃくちゃシンプルに答えてるよね。でも、これって本当に難しいこと。だからこそ一生のテーマなんだね。",
+        "estimatedSeconds": 31,
+        "audioReady": true
+      },
+      {
+        "id": "05_review",
+        "stepType": "review",
+        "numberLabel": "STEP 5",
+        "title": "日常あるあるでおさらい！",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "明日、友達と話していて「あ、これ言われたら私なら嫌だな」って思ったら、その言葉を飲み込んでみて。それが孔子先生の言う『恕』の実践だよ。スマホの制限時間があるように、言葉にも自分なりのルールを持つと、人間関係がもっと楽になるはず！",
+        "takeaway": "「自分が嫌なことは相手にもしない」これが最強の思いやり。",
+        "audioFile": "episodes/student_17_rongo_onore/audio/05_review.m4a",
+        "speechText": "明日、友達と話していて、あ、これ言われたら私なら嫌だな、って思ったら、その言葉を飲み込んでみて。それが孔子先生の言う、じょ、の実践だよ。スマホの制限時間があるように、言葉にも自分なりのルールを持つと、人間関係がもっと楽になるはず。自分が嫌なことは相手にもしない。これが最強の思いやり。",
+        "estimatedSeconds": 28,
+        "audioReady": true
+      }
+    ],
+    "audience": "student",
+    "partIndex": 1,
+    "partTotal": 1,
+    "defaultVoice": "Aoede",
+    "createdAt": "2027-01-02",
+    "ttsStylePrompt": "warm, bright, natural, friendly radio host, engaging pace",
+    "groundingSources": [
+      {
+        "title": "Wikisource: 論語/衞靈公第十五",
+        "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94"
+      },
+      {
+        "title": "Wikisource: 論語拾遺 (四庫全書本)",
+        "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E6%8B%BE%E9%81%BA_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29"
+      }
+    ],
+    "estimatedChars": 815,
+    "estimatedMinutes": 3
+  },
+  "student_18_rongo_ayamachi": {
+    "id": "student_18_rongo_ayamachi",
+    "series": "中学漢文：論語・名言スタート",
+    "seriesReading": "ちゅうがくかんぶん、ろんご・めいげんスタート",
+    "episodeNumber": "Vol.18",
+    "title": "過ちて改めざる、是を過ちと謂う",
+    "titleReading": "あやまちてあらためざる、これをあやまちという",
+    "subtitle": "「まあいっか」が一番の失敗？自分をアップデートする魔法の言葉",
+    "source": "『論語』衛霊公第十五",
+    "chapters": [
+      {
+        "id": "01_aruaru",
+        "stepType": "aruaru",
+        "numberLabel": "STEP 1",
+        "title": "「まあいっか」で放置してない？",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "テストでケアレスミス発見！「あーあ、やっちゃった」って落ち込むよね。でも、そのあとが大事。間違えた問題をそのまま放置して「次は気をつければいっか」って流してない？実はその「放置」こそが、本当の失敗の始まりかもしれないよ。",
+        "audioFile": "episodes/student_18_rongo_ayamachi/audio/01_aruaru.m4a",
+        "speechText": "STEP 1、まあいっかで放置してない？テストでケアレスミスを発見したとき、「あーあ、やっちゃった」って落ち込むよね。でも、そのあとが大事なんだ。間違えた問題をそのまま放置して、「次は気をつければいっか」って流してない？実はその「放置」こそが、本当の失敗の始まりかもしれないよ。",
+        "estimatedSeconds": 28,
+        "audioReady": true
+      },
+      {
+        "id": "02_idiom",
+        "stepType": "idiom",
+        "numberLabel": "STEP 2",
+        "title": "今日のことば：過ちて改めざる、是を過ちと謂う",
+        "idiom": {
+          "word": "過ちて改めざる、是を過ちと謂う",
+          "reading": "あやまちてあらためざる、これをあやまちという",
+          "coreMeaning": "失敗すること自体は問題ではない。それを直そうとしないことこそが、本当の過ちである。"
+        },
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "孔子先生の言葉だよ。人間だもの、誰だってミスはする。でも、そのミスを「自分の成長のチャンス」に変えられるか、「なかったこと」にするかで、未来の自分は全然違ってくるんだ。",
+        "audioFile": "episodes/student_18_rongo_ayamachi/audio/02_idiom.m4a",
+        "speechText": "STEP 2、今日のことば。あやまちてあらためざる、これをあやまちという。失敗すること自体は問題ではない。それを直そうとしないことこそが、本当の過ちであるという意味だよ。孔子先生の言葉だ。人間だもの、誰だってミスはする。でも、そのミスを自分の成長のチャンスに変えられるか、なかったことにするかで、未来の自分は全然違ってくるんだ。",
+        "estimatedSeconds": 33,
+        "audioReady": true
+      },
+      {
+        "id": "03_reading",
+        "stepType": "reading",
+        "numberLabel": "STEP 3",
+        "title": "原文と読み下し文＆ドヤ顔ポイント",
+        "original": "子曰：「過而不改，是謂過矣。」",
+        "kakikudashi": "子曰く、過ちて改めざる、是を過ちと謂う。",
+        "kakikudashiRuby": "<ruby>子<rt>し</rt></ruby>曰く、<ruby>過<rt>あやま</rt></ruby>ちて<ruby>改<rt>あらた</rt></ruby>めざる、<ruby>是<rt>これ</rt></ruby>を<ruby>過<rt>あやま</rt></ruby>ちと<ruby>謂<rt>い</rt></ruby>う。",
+        "glossary": [
+          {
+            "term": "子",
+            "reading": "し",
+            "meaning": "先生。ここでは孔子のこと。"
+          },
+          {
+            "term": "過つ",
+            "reading": "あやまつ",
+            "meaning": "失敗する、間違える。"
+          },
+          {
+            "term": "改む",
+            "reading": "あらためる",
+            "meaning": "直す、改善する。"
+          },
+          {
+            "term": "是",
+            "reading": "これ",
+            "meaning": "これ。指示代名詞。"
+          },
+          {
+            "term": "謂う",
+            "reading": "いう",
+            "meaning": "～と呼ぶ、～と言う。"
+          }
+        ],
+        "modern": "",
+        "commentary": "ドヤ顔ポイント！まず『子』は孔子先生のこと。漢文では先生への敬意を込めてこう呼ぶよ。そして『過ちて改めざる』の『ざる』は打ち消しの助動詞。つまり「直さない」ってこと。この短いフレーズの中に、ミスをどう捉えるかという人生の哲学が詰まってるんだ。",
+        "audioFile": "episodes/student_18_rongo_ayamachi/audio/03_reading.m4a",
+        "speechText": "STEP 3、原文と読み下し文。それでは、読み下し文を聴いてみましょう。「し、いわく。あやまちて、あらためざる。これを、あやまちと、いう。」ドヤ顔ポイント！まず「し」は孔子先生のこと。漢文では先生への敬意を込めてこう呼ぶよ。そして「あやまちてあらためざる」の「ざる」は打ち消しの助動詞。つまり「直さない」ってこと。この短いフレーズの中に、ミスをどう捉えるかという人生の哲学が詰まってるんだ。",
+        "estimatedSeconds": 39,
+        "audioReady": true
+      },
+      {
+        "id": "04_modern",
+        "stepType": "modern",
+        "numberLabel": "STEP 4",
+        "title": "現代語訳でストーリーをつかむ",
+        "original": "子曰：「過而不改，是謂過矣。」",
+        "kakikudashi": "子曰く、過ちて改めざる、是を過ちと謂う。",
+        "kakikudashiRuby": "<ruby>子<rt>し</rt></ruby>曰く、<ruby>過<rt>あやま</rt></ruby>ちて<ruby>改<rt>あらた</rt></ruby>めざる、<ruby>是<rt>これ</rt></ruby>を<ruby>過<rt>あやま</rt></ruby>ちと<ruby>謂<rt>い</rt></ruby>う。",
+        "modern": "孔子先生がおっしゃいました。「失敗をして、それを直そうとしないこと。それこそを、本当の『過ち』と言うのだよ。」",
+        "commentary": "ミスを隠したり、言い訳したりする方が、ミスそのものよりずっとカッコ悪いってことだね。",
+        "audioFile": "episodes/student_18_rongo_ayamachi/audio/04_modern.m4a",
+        "speechText": "STEP 4、現代語訳でストーリーをつかむ。孔子先生がおっしゃいました。「失敗をして、それを直そうとしないこと。それこそを、本当の過ちと言うのだよ。」ミスを隠したり、言い訳したりする方が、ミスそのものよりずっとカッコ悪いってことだね。",
+        "estimatedSeconds": 23,
+        "audioReady": true
+      },
+      {
+        "id": "05_review",
+        "stepType": "review",
+        "numberLabel": "STEP 5",
+        "title": "日常あるあるでおさらい！",
+        "original": "",
+        "kakikudashi": "",
+        "kakikudashiRuby": "",
+        "modern": "",
+        "commentary": "さっきのテストのケアレスミス、今すぐ解き直せば「過ち」じゃなくて「成長の証」に変わるよ！21時のスマホ制限まであと少し。今のうちに苦手を一つ潰して、明日の自分をちょっとだけアップデートしちゃおう！",
+        "takeaway": "ミスは直せば宝物、放置すれば本当の過ち。",
+        "audioFile": "episodes/student_18_rongo_ayamachi/audio/05_review.m4a",
+        "speechText": "STEP 5、日常あるあるでおさらい！さっきのテストのケアレスミス、今すぐ解き直せば「過ち」じゃなくて「成長の証」に変わるよ！今のうちに苦手を一つ潰して、明日の自分をちょっとだけアップデートしちゃおう！今日のまとめ。ミスは直せば宝物、放置すれば本当の過ち。",
+        "estimatedSeconds": 25,
+        "audioReady": true
+      }
+    ],
+    "audience": "student",
+    "partIndex": 1,
+    "partTotal": 1,
+    "defaultVoice": "Aoede",
+    "createdAt": "2027-01-02",
+    "ttsStylePrompt": "warm, bright, natural, friendly radio host, engaging pace",
+    "groundingSources": [
+      {
+        "title": "Wikisource: 論語/衞靈公第十五",
+        "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94"
+      },
+      {
+        "title": "Wikisource: 論語拾遺 (四庫全書本)",
+        "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E6%8B%BE%E9%81%BA_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29"
+      },
+      {
+        "title": "Wikisource: 過秦論/中",
+        "url": "https://zh.wikisource.org/wiki/%E9%81%8E%E7%A7%A6%E8%AB%96/%E4%B8%AD"
+      }
+    ],
+    "estimatedChars": 738,
+    "estimatedMinutes": 3
   }
 };

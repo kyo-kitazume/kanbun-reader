@@ -1,0 +1,138 @@
+{
+  "id": "student_17_rongo_onore",
+  "series": "中学漢文：論語・名言スタート",
+  "seriesReading": "ちゅうがくかんぶん、ろんご・めいげんスタート",
+  "episodeNumber": "Vol.17",
+  "title": "己の欲せざる所、人に施すこと勿れ",
+  "titleReading": "おのれのほっせざるところ、ひとにほどこすことなかれ",
+  "subtitle": "友達関係の最強ルールは、2500年前の孔子先生が教えてくれていた！",
+  "source": "『論語』衛靈公第十五",
+  "chapters": [
+    {
+      "id": "01_aruaru",
+      "stepType": "aruaru",
+      "numberLabel": "STEP 1",
+      "title": "「それ、自分が言われたら嫌じゃない？」",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "放課後の教室、友達が誰かの悪口で盛り上がっている時、ふと「あ、それ私に対しても言ってるかも？」ってモヤっとすること、あるよね。あるいは、自分がされて嫌だったことを、つい他の子にやってしまいそうになる瞬間。そんな時、心にブレーキをかけてくれる「最強のルール」を今日は紹介するよ。",
+      "audioFile": "episodes/student_17_rongo_onore/audio/01_aruaru.m4a",
+      "speechText": "中学漢文、ろんご・めいげんスタート。第十七回、おのれのほっせざるところ、ひとにほどこすことなかれ。放課後の教室、友達が誰かの悪口で盛り上がっている時、ふと、あ、それ私に対しても言ってるかも？ってモヤっとすること、あるよね。あるいは、自分がされて嫌だったことを、つい他の子にやってしまいそうになる瞬間。そんな時、心にブレーキをかけてくれる、最強のルールを今日は紹介するよ。",
+      "estimatedSeconds": 37,
+      "audioReady": true
+    },
+    {
+      "id": "02_idiom",
+      "stepType": "idiom",
+      "numberLabel": "STEP 2",
+      "title": "今日のことば：己の欲せざる所、人に施すこと勿れ",
+      "idiom": {
+        "word": "己の欲せざる所、人に施すこと勿れ",
+        "reading": "おのれのほっせざるところ、ひとにほどこすことなかれ",
+        "coreMeaning": "自分がされて嫌なことは、他人にもしちゃダメ。"
+      },
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "これは『論語』の中で、孔子先生の弟子である子貢（しこう）が「一生かけて守るべき言葉ってありますか？」と聞いた時の答えなんだ。シンプルだけど、人間関係の真理だよね。",
+      "audioFile": "episodes/student_17_rongo_onore/audio/02_idiom.m4a",
+      "speechText": "今日のことばは、おのれのほっせざるところ、ひとにほどこすことなかれ。意味は、自分がされて嫌なことは、他人にもしちゃダメ、ということ。これは論語の中で、孔子先生の弟子であるしこうが、一生かけて守るべき言葉ってありますか？と聞いた時の答えなんだ。シンプルだけど、人間関係の真理だよね。",
+      "estimatedSeconds": 28,
+      "audioReady": true
+    },
+    {
+      "id": "03_reading",
+      "stepType": "reading",
+      "numberLabel": "STEP 3",
+      "title": "原文と読み下し文＆ドヤ顔ポイント",
+      "original": "子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」",
+      "kakikudashi": "子貢問ひて曰はく、「一言にして以て終身之を行ふべき者有るか。」と。子曰はく、「其れ恕か。己の欲せざる所、人に施すこと勿れ。」と。",
+      "kakikudashiRuby": "<ruby>子貢<rt>しこう</rt></ruby>問ひて曰はく、「<ruby>一言<rt>いちげん</rt></ruby>にして以て<ruby>終身<rt>しゅうしん</rt></ruby>之を行ふべき者有るか。」と。子曰はく、「<ruby>其<rt>そ</rt></ruby>れ<ruby>恕<rt>じょ</rt></ruby>か。<ruby>己<rt>おのれ</rt></ruby>の<ruby>欲<rt>ほっ</rt></ruby>せざる<ruby>所<rt>ところ</rt></ruby>、人に<ruby>施<rt>ほどこ</rt></ruby>すこと<ruby>勿<rt>なか</rt></ruby>れ。」と。",
+      "glossary": [
+        {
+          "term": "子貢",
+          "reading": "しこう",
+          "meaning": "孔子の弟子の一人。商売上手で頭の回転が速いことで有名。"
+        },
+        {
+          "term": "終身",
+          "reading": "しゅうしん",
+          "meaning": "一生の間。死ぬまでずっと。"
+        },
+        {
+          "term": "恕",
+          "reading": "じょ",
+          "meaning": "思いやり。相手の立場になって考えること。"
+        },
+        {
+          "term": "施す",
+          "reading": "ほどこす",
+          "meaning": "与える、実行する。"
+        },
+        {
+          "term": "勿れ",
+          "reading": "なかれ",
+          "meaning": "〜してはいけない（禁止の助動詞）。"
+        }
+      ],
+      "modern": "",
+      "commentary": "ここで注目は『恕（じょ）』という言葉。これは「如（ごとし）」と「心」を合わせた字で、「相手の心を自分の心と同じように扱う」という意味なの。テストで「恕」の意味を聞かれたら「思いやり」って即答してね！",
+      "audioFile": "episodes/student_17_rongo_onore/audio/03_reading.m4a",
+      "speechText": "それでは、読み下し文を聴いてみましょう。しこう、とひていわく、いちげんにして、もってしゅうしん、これを、おこなうべきものあるか。し、いわく、それ、じょか。おのれの、ほっせざるところ、ひとに、ほどこすこと、なかれ。ここで注目は、じょという言葉。これは、如と心を合わせた字で、相手の心を自分の心と同じように扱うという意味なの。テストで、じょ、の意味を聞かれたら、思いやり、って即答してね。",
+      "estimatedSeconds": 38,
+      "audioReady": true
+    },
+    {
+      "id": "04_modern",
+      "stepType": "modern",
+      "numberLabel": "STEP 4",
+      "title": "現代語訳でストーリーをつかむ",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "子貢が孔子に尋ねました。「一生かけて守り続けるべき、たった一つの言葉はありますか？」孔子は答えました。「それは『恕（思いやり）』だ。自分がされて嫌なことは、他人にもしてはいけないよ。」",
+      "commentary": "孔子先生、めちゃくちゃシンプルに答えてるよね。でも、これって本当に難しいこと。だからこそ一生のテーマなんだね。",
+      "audioFile": "episodes/student_17_rongo_onore/audio/04_modern.m4a",
+      "speechText": "続いて現代語訳です。しこうが孔子に尋ねました。一生かけて守り続けるべき、たった一つの言葉はありますか？孔子は答えました。それは、じょ、つまり思いやりだ。自分がされて嫌なことは、他人にもしてはいけないよ。孔子先生、めちゃくちゃシンプルに答えてるよね。でも、これって本当に難しいこと。だからこそ一生のテーマなんだね。",
+      "estimatedSeconds": 31,
+      "audioReady": true
+    },
+    {
+      "id": "05_review",
+      "stepType": "review",
+      "numberLabel": "STEP 5",
+      "title": "日常あるあるでおさらい！",
+      "original": "",
+      "kakikudashi": "",
+      "kakikudashiRuby": "",
+      "modern": "",
+      "commentary": "明日、友達と話していて「あ、これ言われたら私なら嫌だな」って思ったら、その言葉を飲み込んでみて。それが孔子先生の言う『恕』の実践だよ。スマホの制限時間があるように、言葉にも自分なりのルールを持つと、人間関係がもっと楽になるはず！",
+      "takeaway": "「自分が嫌なことは相手にもしない」これが最強の思いやり。",
+      "audioFile": "episodes/student_17_rongo_onore/audio/05_review.m4a",
+      "speechText": "明日、友達と話していて、あ、これ言われたら私なら嫌だな、って思ったら、その言葉を飲み込んでみて。それが孔子先生の言う、じょ、の実践だよ。スマホの制限時間があるように、言葉にも自分なりのルールを持つと、人間関係がもっと楽になるはず。自分が嫌なことは相手にもしない。これが最強の思いやり。",
+      "estimatedSeconds": 28,
+      "audioReady": true
+    }
+  ],
+  "audience": "student",
+  "partIndex": 1,
+  "partTotal": 1,
+  "defaultVoice": "Aoede",
+  "createdAt": "2027-01-02",
+  "ttsStylePrompt": "warm, bright, natural, friendly radio host, engaging pace",
+  "groundingSources": [
+    {
+      "title": "Wikisource: 論語/衞靈公第十五",
+      "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94"
+    },
+    {
+      "title": "Wikisource: 論語拾遺 (四庫全書本)",
+      "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E%E6%8B%BE%E9%81%BA_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29"
+    }
+  ],
+  "estimatedChars": 815,
+  "estimatedMinutes": 3
+}
